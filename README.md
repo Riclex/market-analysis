@@ -78,7 +78,7 @@ This platform is designed to assist users in analysing financial markets and gen
         ALPHA_VANTAGE_KEY="your_api_key"
         NEWS_API_KEY="your_api_key"
         FRED_API_KEY="your_api_key"
-        DB_URI="postgresql:://finance_user:securepass@localhost:5432/finance"
+        DB_URI="postgresql:://finance_user:your_password@localhost:5432/finance"
     ```
 5. Initialize databse:
     ```bash
